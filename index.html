@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YT Downloader — MP3 & MP4</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script src="script.js"></script>
+</head>
+<body>
+<div class="wrapper">
+
+  <!-- Header -->
+  <div class="header">
+    <div class="logo">
+      <div class="logo-icon">▶</div>
+      <span class="logo-text">YTDownloader</span>
+    </div>
+    <div class="tagline">Grátis · Rápido · Sem Registro</div>
+    <h1>Baixe vídeos do YouTube<br>em <span>MP3 & MP4</span></h1>
+    <p class="subtitle">Cole o link, escolha o formato e baixe em segundos.<br>Alta qualidade de áudio e vídeo.</p>
+  </div>
+
+  <!-- Format tabs -->
+  <div class="format-tabs">
+    <button class="tab-btn active-mp3" id="tabMp3" onclick="setMode('mp3')">🎵 MP3 — Áudio</button>
+    <button class="tab-btn" id="tabMp4" onclick="setMode('mp4')">🎬 MP4 — Vídeo</button>
+  </div>
+
+  <!-- Input card -->
+  <div class="input-card">
+    <div class="input-row">
+      <input class="url-input" id="urlInput" type="url"
+        placeholder="Cole aqui o link do YouTube — https://youtube.com/watch?v=..." />
+      <button class="paste-btn" title="Colar da área de transferência" onclick="pasteFromClipboard()">📋</button>
+    </div>
+
+    <!-- Quality options -->
+    <div id="qualitySection" style="margin-top:18px;">
+      <div class="quality-label" id="qualityLabel">Qualidade de áudio:</div>
+      <div class="quality-row" id="qualityRow">
+        <div class="quality-chip active" onclick="selectQuality(this,'128kbps')">128 kbps</div>
+        <div class="quality-chip" onclick="selectQuality(this,'192kbps')">192 kbps</div>
+        <div class="quality-chip" onclick="selectQuality(this,'320kbps')">320 kbps</div>
+      </div>
+    </div>
+
+    <button class="convert-btn mp3-mode" id="convertBtn" onclick="startConvert()">
+      🎵 Converter para MP3
+    </button>
+    <div class="progress-bar-wrap" id="progressWrap">
+      <div class="progress-bar-fill" id="progressFill"></div>
+    </div>
+    <div class="status-msg" id="statusMsg"></div>
+  </div>
+
+  <!-- Result card -->
+  <div class="result-card" id="resultCard">
+    <div class="result-inner">
+      <img class="thumb" id="resultThumb" src="" alt="Thumbnail" />
+      <div class="result-info">
+        <div class="result-title" id="resultTitle">—</div>
+        <div class="result-meta" id="resultMeta">—</div>
+      </div>
+    </div>
+    <a class="download-btn mp3-dl" id="downloadBtn" href="#" target="_blank">
+      ⬇ Baixar arquivo
+    </a>
+  </div>
+
+  <!-- Tutorial -->
+  <div class="tutorial">
+    <div class="section-title">Como usar</div>
+    <div class="steps-grid">
+      <div class="step-card">
+        <div class="step-icon">🔗</div>
+        <div class="step-num">#1</div>
+        <div class="step-h">Copie o URL do vídeo</div>
+        <div class="step-p">Acesse o YouTube e copie o link do vídeo desejado pela barra de endereços ou pelo botão "Compartilhar".</div>
+      </div>
+      <div class="step-card">
+        <div class="step-icon">📋</div>
+        <div class="step-num">#2</div>
+        <div class="step-h">Cole o URL</div>
+        <div class="step-p">Cole o link no campo de texto acima. Use o botão 📋 para colar automaticamente da área de transferência.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-icon">⚡</div>
+        <div class="step-num">#3</div>
+        <div class="step-h">Inicie a conversão</div>
+        <div class="step-p">Escolha o formato (MP3 ou MP4) e a qualidade desejada. Em seguida, clique no botão de converter.</div>
+      </div>
+      <div class="step-card">
+        <div class="step-icon">💾</div>
+        <div class="step-num">#4</div>
+        <div class="step-h">Baixe o arquivo</div>
+        <div class="step-p">Seu arquivo estará pronto em instantes. Clique em "Baixar" para salvar no seu dispositivo.</div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Features -->
+  <div class="features">
+    <div class="feat">
+      <div class="feat-icon">🎵</div>
+      <div class="feat-text"><strong>MP3 até 320 kbps</strong>Qualidade de áudio máxima disponível.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">🎬</div>
+      <div class="feat-text"><strong>MP4 até 4K</strong>Vídeo em alta resolução preservado.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">⚡</div>
+      <div class="feat-text"><strong>Conversão rápida</strong>Processamento otimizado em segundos.</div>
+    </div>
+    <div class="feat">
+      <div class="feat-icon">🔒</div>
+      <div class="feat-text"><strong>Seguro e gratuito</strong>Sem registro, sem coleta de dados.</div>
+    </div>
+  </div>
+
+</div>
+
+
+</body>
+</html>
