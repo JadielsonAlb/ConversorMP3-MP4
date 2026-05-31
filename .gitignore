@@ -1,0 +1,14 @@
+# Binário do yt-dlp
+yt-dlp.exe
+yt-dlp
+ 
+# Dependências Node
+node_modules/
+ 
+# Arquivos temporários do sistema
+.DS_Store
+Thumbs.db
+ 
+# Logs
+*.log
+npm-debug.log*
