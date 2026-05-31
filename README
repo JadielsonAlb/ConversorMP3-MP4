@@ -1,12 +1,58 @@
-# ConversorMP3/MP4 — MP3 & MP4
+# 🎵 ConversorMP3/MP4
 
+Converta vídeos do YouTube para **MP3** (áudio) ou **MP4** (vídeo) de forma rápida e simples.
 
+## ✨ Recursos
 
-## Como usar
+* Conversão para MP3 e MP4
+* Interface simples e intuitiva
+* Seleção de qualidade de áudio e vídeo
+* Download direto após a conversão
 
-1. **Copie o link** do vídeo no YouTube
-2. **Cole o link** no campo de texto do app
-3. **Escolha o formato** — aba MP3 para áudio, aba MP4 para vídeo
-4. **Escolha a qualidade** — 128/192/320 kbps para MP3 ou 360p/480p/720p/1080p para MP4
-5. Clique em **Converter** e aguarde
-6. Clique em **Baixar** para salvar o arquivo
+## 🚀 Como usar
+
+### 1. Copie o link do vídeo
+
+Acesse o YouTube e copie a URL do vídeo desejado.
+
+### 2. Cole o link no aplicativo
+
+Insira o link no campo de texto principal.
+
+### 3. Escolha o formato
+
+* **MP3** → Apenas áudio
+* **MP4** → Vídeo completo
+
+### 4. Selecione a qualidade
+
+#### MP3
+
+* 128 kbps
+* 192 kbps
+* 320 kbps
+
+#### MP4
+
+* 360p
+* 480p
+* 720p
+* 1080p
+
+### 5. Converta
+
+Clique em **Converter** e aguarde o processamento do arquivo.
+
+### 6. Baixe
+
+Após a conversão ser concluída, clique em **Baixar** para salvar o arquivo em seu computador.
+
+## 📌 Observações
+
+* O tempo de conversão pode variar de acordo com a duração do vídeo.
+* Uma conexão estável com a internet é recomendada.
+* Algumas qualidades podem não estar disponíveis para determinados vídeos.
+
+---
+
+Desenvolvido com ❤️ para facilitar a conversão de vídeos e músicas.
